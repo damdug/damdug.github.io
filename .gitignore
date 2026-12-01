@@ -25,3 +25,7 @@ pnpm-debug.log*
 
 # Vercel build artifacts
 .vercel/
+
+# local env files
+.env.local
+.env.*.local

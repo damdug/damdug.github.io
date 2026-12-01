@@ -1,54 +1,34 @@
-# damdug.com
+# douglasmgalloway.com
 
-Personal platform for Douglas M. Galloway — systems thinker, builder, coach.
+Site for Douglas M. Galloway's consulting practice, Business Strategy & Digital Engagement Consulting.
 
-## Tech Stack
+## Stack
 
-- Astro (SSR mode with Vercel adapter)
-- Content Collections for notes and HDK content
-- Vercel Edge Functions for authentication
-- Buttondown API for newsletter
-- IBM Plex Mono typography
-- Plain CSS (no frameworks)
+- Astro 5 (server output) on Vercel
+- Plain CSS with design tokens in `src/styles/global.css`
+- Fonts: Fraunces (headlines), Inter (body), IBM Plex Mono (small labels)
+- Contact form: Formspree
 
-## Setup
+## Run locally
 
-1. Install dependencies:
 ```bash
 npm install
-```
-
-2. Create `.env` from `.env.example` and add your API keys:
-```bash
-BUTTONDOWN_API_KEY=your_buttondown_api_key
-AUTH_SECRET=your_random_secret_string_min_32_chars
-SITE_URL=https://damdug.com
-```
-
-3. Run development server:
-```bash
 npm run dev
 ```
 
-## Deployment
+## Where things live
 
-The site is configured for Vercel deployment. Push to main branch to deploy automatically.
+- `src/config.ts` — booking link, email and LinkedIn URL. Update `BOOKING_URL` when the Google Calendar booking page is live.
+- `src/pages` — routes. `index.astro` is the home page.
+- `src/components`, `src/layouts`, `src/styles` — shared pieces.
+- `archive/` — the previous site and old migration notes. Not part of the build.
 
-## Structure
+## Deploy
 
-- `/src/pages` - All routes and API endpoints
-- `/src/content` - Content collections (notes, hdk)
-- `/src/components` - Reusable Astro components
-- `/src/layouts` - Layout templates
-- `/src/styles` - Global CSS
-- `/legacy` - Archived original site files
+Pushes to the production branch deploy on Vercel. Work happens on a branch; review before merging.
 
-## Authentication
+## Notes
 
-The `/resources` route is protected by middleware. Users must:
-1. Submit email via SignupForm
-2. Receive magic link via email
-3. Click link to set auth cookie (90 day expiry)
-4. Access granted to /resources
-
-Magic link flow: SignupForm → /api/subscribe → email → /confirm → /api/verify → /resources
+- No prices appear on the public site. Pricing is discussed on the intro call.
+- Do not commit `.env*` files or any credentials.
+- This practice is separate from Esoteria. Do not use Esoteria's brand language here.

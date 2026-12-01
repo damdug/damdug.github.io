@@ -6,6 +6,7 @@
 .card {
   background: var(--bg-surface);
   border: 1px solid var(--border);
+  border-radius: 12px;
   padding: var(--space-lg);
   transition: border-color 0.15s;
 }
@@ -38,26 +39,28 @@
 /* Buttons */
 .btn {
   display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.8125rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--text-primary);
-  border: 1px solid var(--border);
-  padding: 0.6rem 1.5rem;
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  padding: 0.8rem 1.5rem;
   cursor: pointer;
   background: transparent;
-  transition: border-color 0.15s, color 0.15s;
+  text-decoration: none;
+  transition: background 0.15s, color 0.15s;
 }
-.btn:hover { border-color: var(--accent); color: var(--accent); }
-.btn--accent { border-color: var(--accent); color: var(--accent); }
-.btn--accent:hover { background: var(--accent); color: var(--bg-primary); }
+.btn:hover { background: var(--accent); color: #FFFFFF; }
+.btn--accent { background: var(--accent); color: #FFFFFF; }
+.btn--accent:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #FFFFFF; }
 
 /* Forms */
 .form-row { display: flex; gap: var(--space-sm); flex-wrap: wrap; }
 .form-input {
-  font-family: var(--font-mono);
-  font-size: 0.875rem;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  border-radius: 8px;
   background: var(--bg-surface);
   border: 1px solid var(--border);
   color: var(--text-primary);

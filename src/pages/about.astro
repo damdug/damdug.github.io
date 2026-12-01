@@ -1,34 +1,57 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { BOOKING_URL, BOOKING_LABEL } from '../config';
 ---
-<BaseLayout title="About" description="Douglas M. Galloway — Intelligence Architect. Co-Founder, Esoteria. Systems thinker and builder based in Baja California.">
+<BaseLayout title="About" description="Douglas M. Galloway helps small businesses and sole proprietors turn a scattered digital presence into one system they can run themselves.">
   <article class="container section">
-    <h1>Douglas M. Galloway</h1>
-    <p class="label" style="margin-top: var(--space-sm); margin-bottom: var(--space-xl);">Intelligence Architect · Co-Founder, Esoteria · Baja California</p>
+    <p class="label">About</p>
+    <h1 style="margin-top: var(--space-sm); margin-bottom: var(--space-xl);">Hello, I'm Douglas.</h1>
 
-    <div style="max-width: 65ch; display: flex; flex-direction: column; gap: var(--space-lg);">
-      <p>I manufacture and distribute good ideas.</p>
+    <div class="about">
+      <img
+        class="about__photo"
+        src="/images/douglas-galloway-portrait.jpg"
+        alt="Douglas M. Galloway"
+        width="480"
+        height="600"
+      />
+      <div class="about__text">
+      <p>I've spent over 20 years helping organizations choose the right technology and actually use it. I've led product and AI strategy at a software company, and I've run small businesses of my own, so I know what it's like to be the owner, the marketer and the IT department all at once.</p>
 
-      <p>The work is the same at every scale. What changes is the surface it runs on.</p>
+      <p>I'm a strategist first. Before I touch a tool, I work out what you need, in which tools, and why. Then I write it down so you can run it. Most clients take it from there, and some keep me on for monthly support. And if you hire an agency or a freelancer later, they get a clear plan to work from, so you aren't the one supplying everything. The point is to give your time back to the part of the business you love.</p>
 
-      <p>I co-founded <a href="https://www.esoteriaai.com" target="_blank" rel="noopener noreferrer">Esoteria</a> in Baja California. We build intelligence infrastructure for mission-driven organizations — the structural layer that converts fragmented data into governed, repeatable decision logic. The work grew from years of practice in a region where the gap between organizational ambition and organizational capacity is immediate and visible.</p>
+      <p>I also founded Esoteria, a separate company that does data and AI work for mission-driven organizations. I live in Ensenada, Baja California, and work with clients online.</p>
 
-      <p>The HDK is a personal framework I built over years of practice and made public because the methodology is worth sharing. It's a practitioner's field manual — not a self-help book. The same rigor you'd bring to building anything that matters, applied to how you actually operate.</p>
+      <p style="color: var(--text-primary); font-family: var(--font-serif); font-size: 1.375rem;">I manufacture and distribute good ideas. The ones worth keeping are the ones you can run yourself.</p>
 
-      <hr />
-
-      <div>
-        <h3 style="margin-bottom: var(--space-md);">What I'm working on</h3>
-        <p>Consulting engagements with individuals and organizations ready to examine how they actually work — the process design, the decision logic, the execution gaps that compound quietly. Personal engagements with people who've outgrown the frameworks they've tried and want to work with someone on their specific situation. Both start with a conversation.</p>
-        <p style="margin-top: var(--space-md);">If that sounds like what you need, the <a href="/work-with-me" style="color: var(--accent);">Work With Me page</a> is where that starts.</p>
-      </div>
-
-      <hr />
-
-      <div>
-        <h3 style="margin-bottom: var(--space-md);">Outside the work</h3>
-        <p>I'm based in Baja California. I climb, spend time in the desert, and tinker with synthesizers. Not everything needs to connect to the work.</p>
+      <p><a href={BOOKING_URL} class="btn btn--accent">{BOOKING_LABEL}</a></p>
       </div>
     </div>
   </article>
 </BaseLayout>
+
+<style>
+  .about {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: var(--space-xl);
+    align-items: start;
+  }
+  .about__text {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    order: 1;
+  }
+  .about__photo {
+    order: 2;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid var(--border-subtle);
+  }
+  @media (max-width: 768px) {
+    .about { grid-template-columns: 1fr; }
+    .about__photo { order: 0; max-width: 320px; }
+  }
+</style>

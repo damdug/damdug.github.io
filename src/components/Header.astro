@@ -1,11 +1,36 @@
 ---
 import Navigation from './Navigation.astro';
+import { BOOKING_URL } from '../config';
 ---
-<header style="border-bottom: 1px solid var(--border); padding: var(--space-md) 0;">
-  <div class="container--wide" style="display: flex; justify-content: space-between; align-items: center; padding: 0 var(--space-lg); max-width: var(--max-width-wide); margin: 0 auto;">
-    <a href="/" style="font-size: 0.875rem; font-weight: 500; letter-spacing: 0.06em;">
-      DMG<span style="color: var(--accent);">_</span>
-    </a>
-    <Navigation />
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="/" class="wordmark">Douglas M. Galloway</a>
+    <div class="site-header__right">
+      <Navigation />
+      <a href={BOOKING_URL} class="btn btn--accent site-header__cta">Book a free intro</a>
+    </div>
   </div>
 </header>
+
+<style>
+  .site-header { border-bottom: 1px solid var(--border-subtle); padding: var(--space-md) 0; }
+  .site-header__inner {
+    max-width: var(--max-width-wide);
+    margin: 0 auto;
+    padding: 0 var(--space-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-md);
+  }
+  .site-header__right { display: flex; align-items: center; gap: var(--space-lg); }
+  .wordmark {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    font-size: 1.375rem;
+    color: var(--text-primary);
+    text-decoration: none;
+  }
+  .site-header__cta { padding: 0.6rem 1.1rem; font-size: 1rem; }
+  @media (max-width: 768px) { .site-header__cta { display: none; } }
+</style>

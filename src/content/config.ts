@@ -5,24 +5,10 @@ const notes = defineCollection({
     title: z.string(),
     description: z.string(),
     date: z.date(),
-    category: z.enum(['life', 'wellness', 'business', 'technology', 'creativity']),
-    tags: z.array(z.string()).optional(),
+    category: z.enum(['presence', 'systems', 'time', 'tools']),
     author: z.string().default('Douglas M. Galloway'),
     draft: z.boolean().default(false),
   }),
 });
 
-const hdk = defineCollection({
-  schema: z.object({
-    title: z.string(),
-    description: z.string(),
-    date: z.date(),
-    section: z.string().optional(),
-    order: z.number().optional(),
-    tags: z.array(z.string()).optional(),
-    author: z.string().default('Douglas M. Galloway'),
-    draft: z.boolean().default(false),
-  }),
-});
-
-export const collections = { notes, hdk };
+export const collections = { notes };
