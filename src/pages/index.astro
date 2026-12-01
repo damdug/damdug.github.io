@@ -1,25 +1,167 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { BOOKING_URL, BOOKING_LABEL } from '../config';
+
+const pains = [
+  { title: 'You do not know where to start.', body: 'Which platforms, what to say, and how often. Everyone has an opinion and none of it fits your business.' },
+  { title: 'The same post on five platforms.', body: 'Hours go to copying and pasting instead of running the business.' },
+  { title: 'Messaging that does not match.', body: 'Your website says one thing, Instagram another, and nobody could say which is right.' },
+  { title: 'Hiring help, then doing most of it anyway.', body: 'You supply the message, the photos and the content, then review it at the last minute.' },
+  { title: 'Paying an agency and not sure what you got.', body: 'Big invoices for work you cannot judge, in terms you do not use.' },
+  { title: 'Tools that do not talk to each other.', body: 'And nobody wrote down how any of it works.' },
+];
+const services = [
+  { n: '01', name: 'Quick Check', price: '$100', body: 'A 45-minute call and a one-page list of the three fixes that will help most, plus a check that people can find you. A low-risk way to see how I work.' },
+  { n: '02', name: 'Stack Audit', price: '$495', body: 'A detailed review of every site, account, listing and tool you use, showing what to keep, fix, cut and add.' },
+  { n: '03', name: 'Roadmap', price: '$1,995', body: 'A repeatable plan built from your audit: the right platforms, the types of posts to share and when, a plan for being found, and the numbers to watch.' },
+  { n: '04', name: 'Ongoing Support', price: '$400 a month', body: 'A monthly call and help with new ideas while you run the plan yourself. Month to month, cancel anytime.' },
+  { n: '+', name: 'Build', price: 'Custom quote', body: 'Anything else you need, such as a simple website or setup work, quoted in writing before work starts.' },
+];
+const steps = [
+  { title: 'We talk', body: 'A free 15-minute intro.' },
+  { title: 'I review', body: 'Everything you use, in one place.' },
+  { title: 'You get a plan', body: 'In plain language, with next steps.' },
+  { title: 'You run it', body: 'With a written plan, and monthly support if you want it.' },
+];
 ---
 
-<BaseLayout title="Home" description="Douglas M. Galloway — Systems thinker and builder. Frameworks developed from practice, made available because they're useful beyond my own context.">
-<style>
-  footer { margin-top: 0 !important; }
-</style>
-  <section class="section">
-    <div class="container">
-      <p class="label" style="margin-bottom: var(--space-md);">DOUGLAS M. GALLOWAY</p>
-      <p style="margin-bottom: var(--space-md); color: var(--text-tertiary); font-size: 0.875rem;">For people building something real who keep running into the same ceiling.</p>
-      <h1 class="cursor">Systems over shortcuts.</h1>
-      <p style="margin-top: var(--space-lg); max-width: 60ch;">
-        I build systems — for organizations, for teams, for myself. The lens doesn't change with the scale.
-      </p>
-      <div style="margin-top: var(--space-xl); display: flex; flex-direction: column; gap: var(--space-md); max-width: 480px;">
-        <a href="https://calendly.com/damdug/30min" target="_blank" rel="noopener noreferrer" class="btn btn--accent">
-          Ready to work on it? Start with a free 30-minute call →
-        </a>
-        <a href="/frameworks" style="font-size: 0.875rem; color: var(--text-tertiary);">Explore the frameworks →</a>
+<BaseLayout title="Business Strategy & Digital Engagement Consulting">
+  <section class="hero container container--wide">
+    <div class="hero__text">
+      <p class="label">Business Strategy &amp; Digital Engagement</p>
+      <h1>Managing your online presence shouldn't feel like a second job.</h1>
+      <p class="hero__lede">I help small businesses and sole proprietors turn a scattered digital presence into one coherent, documented system that is easy to run yourself. You leave with a method, not just a batch of posts, so you always know what to say, where to say it, and how to keep it up.</p>
+      <div class="hero__actions">
+        <a href={BOOKING_URL} class="btn btn--accent">{BOOKING_LABEL}</a>
+        <a href="#how">See how it works</a>
+      </div>
+    </div>
+    <svg class="hero__art" viewBox="0 0 520 320" role="img" aria-label="Diagram: on the left, a website, social accounts, booking, email and payments tangled together; on the right, the same tools tidy inside one system.">
+      <text x="20" y="26" font-size="14" font-weight="600" fill="#5E6B6E">Today</text>
+      <g stroke="#BCC8BD" stroke-width="2" fill="none">
+        <path d="M72 66 L82 146" /><path d="M72 66 L182 166" /><path d="M172 86 L72 226" /><path d="M82 146 L172 246" /><path d="M182 166 L72 226" /><path d="M172 86 L82 146" /><path d="M182 166 L172 246" />
+      </g>
+      <g font-size="12" fill="#1E2A2E" font-weight="500">
+        <rect x="30" y="50" width="84" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5CB" /><text x="72" y="71" text-anchor="middle">Website</text>
+        <rect x="130" y="70" width="84" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5CB" /><text x="172" y="91" text-anchor="middle">Social</text>
+        <rect x="40" y="130" width="84" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5CB" /><text x="82" y="151" text-anchor="middle">Booking</text>
+        <rect x="140" y="150" width="84" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5CB" /><text x="182" y="171" text-anchor="middle">Email</text>
+        <rect x="30" y="210" width="84" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5CB" /><text x="72" y="231" text-anchor="middle">Payments</text>
+        <rect x="130" y="230" width="84" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5CB" /><text x="172" y="251" text-anchor="middle">Logins?</text>
+      </g>
+      <path d="M240 160 L282 160" stroke="#2F4B3A" stroke-width="3" /><path d="M276 150 L290 160 L276 170" stroke="#2F4B3A" stroke-width="3" fill="none" />
+      <rect x="304" y="30" width="208" height="270" rx="16" fill="#FFFFFF" stroke="#2F4B3A" stroke-width="2" />
+      <text x="324" y="64" font-size="14" font-weight="600" fill="#2F4B3A">One system, documented</text>
+      <g font-size="13" fill="#1E2A2E" font-weight="500">
+        <rect x="324" y="84" width="168" height="30" rx="8" fill="#EBF0EA" /><text x="340" y="104">Website</text>
+        <rect x="324" y="122" width="168" height="30" rx="8" fill="#EBF0EA" /><text x="340" y="142">Social</text>
+        <rect x="324" y="160" width="168" height="30" rx="8" fill="#EBF0EA" /><text x="340" y="180">Booking</text>
+        <rect x="324" y="198" width="168" height="30" rx="8" fill="#EBF0EA" /><text x="340" y="218">Email</text>
+        <rect x="324" y="236" width="168" height="30" rx="8" fill="#EBF0EA" /><text x="340" y="256">Payments</text>
+      </g>
+    </svg>
+  </section>
+
+  <section class="band">
+    <div class="container container--wide">
+      <h2>Sound familiar?</h2>
+      <div class="grid">
+        {pains.map((p) => (
+          <div class="pain"><p class="pain__title">{p.title}</p><p class="pain__body">{p.body}</p></div>
+        ))}
       </div>
     </div>
   </section>
+
+  <section id="services" class="container container--wide block">
+    <h2>Strategy first. Then a build you can run.</h2>
+    <p class="block__intro">I start with what you actually need, in which tools, and why. Then I set it up and leave you clear documentation, so you are never dependent on me. I work out the message and the system first, so whoever does the work, whether that is you, me or an agency, has everything they need.</p>
+    <div class="grid grid--services">
+      {services.map((s) => (
+        <div class="service"><span class="label">{s.n}</span><h3>{s.name}</h3><p class="service__price">{s.price}</p><p>{s.body}</p></div>
+      ))}
+    </div>
+    <p style="margin-top: 1.5rem;"><a href="/services">See what each step includes, and book a Quick Check or Stack Audit</a></p>
+  </section>
+
+  <section id="how" class="container container--wide block">
+    <h2>How it works</h2>
+    <div class="grid grid--steps">
+      {steps.map((s, i) => (
+        <div class="step"><span class="step__num">{i + 1}</span><p class="step__title">{s.title}</p><p>{s.body}</p></div>
+      ))}
+    </div>
+    <p class="callout"><strong>A method you keep.</strong> The goal is that you can manage this yourself, with tools you already have or free ones, so your time goes back to the part of the business you love. Fixed prices, no contracts, and anything ongoing is month to month.</p>
+  </section>
+
+  <section class="container container--wide about">
+    <div class="monogram" aria-hidden="true">DG</div>
+    <div>
+      <h2>Hello, I'm Douglas.</h2>
+      <p>I have spent over 20 years helping organizations choose and run the right technology. I have led product and AI strategy at a software company, and I have run a small business myself, so I know your hours are limited. I live in Ensenada, Baja California, and work with clients online.</p>
+      <p><a href="/about">More about me</a></p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container container--wide cta__inner">
+      <div>
+        <h2>Not sure where to start?</h2>
+        <p>Book a free 15-minute intro. No pressure, no jargon.</p>
+      </div>
+      <a href={BOOKING_URL} class="cta__btn">{BOOKING_LABEL}</a>
+    </div>
+  </section>
 </BaseLayout>
+
+<style>
+  .hero { display: flex; flex-wrap: wrap; gap: 3rem; align-items: center; padding-top: 3rem; padding-bottom: 4.5rem; }
+  .hero__text { flex: 1 1 440px; min-width: 0; }
+  .hero__text h1 { margin-top: 1rem; }
+  .hero__lede { margin-top: 1.5rem; font-size: 1.25rem; max-width: 34rem; }
+  .hero__actions { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; }
+  .hero__art { flex: 1 1 400px; min-width: 0; width: 100%; height: auto; font-family: var(--font-sans); }
+
+  .band { background: var(--bg-elevated); padding: 4rem 0; }
+  .block { padding-top: 4.5rem; padding-bottom: 1rem; }
+  .block__intro { margin-top: 1rem; }
+  .grid { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1.5rem; }
+  .pain { flex: 1 1 280px; background: var(--bg-surface); border-radius: 12px; padding: 1.75rem; }
+  .pain__title { font-weight: 600; color: var(--text-primary); }
+  .pain__body { margin-top: 0.5rem; font-size: 1rem; }
+
+  .service { flex: 1 1 300px; border-top: 3px solid var(--accent); padding-top: 1rem; }
+  .service h3 { margin-top: 0.25rem; }
+  .service p { margin-top: 0.5rem; font-size: 1rem; }
+  .service .service__price { font-family: var(--font-mono); color: var(--accent); margin-top: 0.25rem; }
+
+  .grid--steps { gap: 1.75rem; }
+  .step { flex: 1 1 220px; }
+  .step__num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 44px; height: 44px; border-radius: 22px;
+    background: var(--accent); color: #FFFFFF;
+    font-family: var(--font-mono); font-weight: 500;
+  }
+  .step__title { margin-top: 0.75rem; font-weight: 600; color: var(--text-primary); }
+  .step p:last-child { font-size: 1rem; }
+  .callout { margin-top: 2.5rem; padding: 1.25rem 1.5rem; background: var(--bg-elevated); border-radius: 12px; max-width: none; color: var(--text-primary); }
+
+  .about { display: flex; flex-wrap: wrap; gap: 2.5rem; align-items: center; padding-top: 3rem; padding-bottom: 4.5rem; }
+  .about > div:last-child { flex: 1 1 440px; min-width: 0; }
+  .about h2 { margin-bottom: 0.75rem; }
+  .about p + p { margin-top: 0.75rem; }
+  .monogram {
+    flex: none; width: 140px; height: 140px; border-radius: 70px;
+    background: var(--accent); color: #FFFFFF;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-serif); font-weight: 600; font-size: 3rem;
+  }
+
+  .cta { background: var(--accent); }
+  .cta__inner { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; justify-content: space-between; padding-top: 4rem; padding-bottom: 4rem; }
+  .cta h2, .cta p { color: #FFFFFF; }
+  .cta p { margin-top: 0.5rem; font-size: 1.1875rem; }
+  .cta__btn { background: #FFFFFF; color: var(--accent); font-weight: 600; padding: 1rem 1.75rem; border-radius: 8px; text-decoration: none; }
+  .cta__btn:hover { background: var(--bg-elevated); color: var(--accent-hover); }
+</style>

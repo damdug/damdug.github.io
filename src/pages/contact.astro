@@ -1,14 +1,15 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { BOOKING_URL } from '../config';
 ---
-<BaseLayout title="Get In Touch" description="For larger engagements, organizational work, and everything else.">
+<BaseLayout title="Contact" description="Send a note about your online presence. I reply within one business day.">
   <article class="container section">
-    <h1 style="margin-bottom: var(--space-lg);">Get In Touch</h1>
-    <p style="margin-bottom: var(--space-xl); max-width: 65ch;">For organizational systems, larger engagements, and everything that doesn't fit a 30-minute call.</p>
+    <h1 style="margin-bottom: var(--space-lg);">Contact</h1>
+    <p style="margin-bottom: var(--space-xl); max-width: 65ch;">Tell me a little about your business and what feels scattered or stuck. I reply within one business day. Prefer a call? <a href={BOOKING_URL}>Book a free 15-minute intro</a>.</p>
 
     <div style="max-width: 600px;">
       <form action="https://formspree.io/f/xnqegrgq" method="POST" style="display: flex; flex-direction: column; gap: var(--space-lg);">
-        <input type="hidden" name="_subject" value="New Contact Inquiry — damdug.com" />
+        <input type="hidden" name="_subject" value="New inquiry from douglasmgalloway.com" />
         <input type="hidden" name="_next" value="/thank-you" />
         <div>
           <label for="name" class="label" style="display: block; margin-bottom: var(--space-xs);">Name</label>

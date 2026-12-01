@@ -4,7 +4,7 @@ import vercel from '@astrojs/vercel';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://damdug.com',
+  site: 'https://douglasmgalloway.com',
   output: 'server',
   adapter: vercel({}),
 });

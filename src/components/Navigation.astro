@@ -1,10 +1,9 @@
 ---
 const navItems = [
-  { href: '/', label: 'Home' },
-  { href: '/about', label: 'About' },
-  { href: '/work-with-me', label: 'The Work' },
-  { href: '/frameworks', label: 'Frameworks' },
+  { href: '/services', label: 'Services' },
   { href: '/notes', label: 'Notes' },
+  { href: '/about', label: 'About' },
+  { href: '/contact', label: 'Contact' },
 ];
 const current = Astro.url.pathname;
 ---
@@ -16,11 +15,11 @@ const current = Astro.url.pathname;
   </button>
   <ul id="nav-menu" class="nav-menu">
     {navItems.map(item => {
-      const isActive = current.startsWith(item.href);
-      const color = isActive ? 'var(--accent)' : 'var(--text-tertiary)';
+      const isActive = !item.href.includes('#') && current.startsWith(item.href);
+      const color = isActive ? 'var(--accent)' : 'var(--text-primary)';
       return (
         <li>
-          <a href={item.href} style={`font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: ${color}; transition: color 0.15s;`}>
+          <a href={item.href} style={`font-size: 1rem; font-weight: 500; text-decoration: none; color: ${color}; transition: color 0.15s;`}>
             {item.label}
           </a>
         </li>
