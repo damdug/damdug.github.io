@@ -13,7 +13,7 @@ const pains = [
 const services = [
   { n: '01', name: 'Quick Check', price: '$100', body: 'A 45-minute call and a one-page list of the three fixes that will help most, plus a check that people can find you. A low-risk way to see how I work.' },
   { n: '02', name: 'Stack Audit', price: '$495', body: 'A detailed review of every site, account, listing and tool you use, showing what to keep, fix, cut and add.' },
-  { n: '03', name: 'Roadmap', price: '$1,995', body: 'A repeatable plan built from your audit: the right platforms, the types of posts to share and when, a plan for being found, and the numbers to watch.' },
+  { n: '03', name: 'Roadmap', price: '$1,995', body: 'A repeatable plan built from your audit: the right platforms, the types of posts to share and when, a plan for being found, and the numbers to watch. Includes your Stack Audit.' },
   { n: '04', name: 'Ongoing Support', price: '$400 a month', body: 'A monthly call and help with new ideas while you run the plan yourself. Month to month, cancel anytime.' },
   { n: '+', name: 'Build', price: 'Custom quote', body: 'Anything else you need, such as a simple website or setup work, quoted in writing before work starts.' },
 ];
@@ -81,7 +81,7 @@ const steps = [
         <div class="service"><span class="label">{s.n}</span><h3>{s.name}</h3><p class="service__price">{s.price}</p><p>{s.body}</p></div>
       ))}
     </div>
-    <p style="margin-top: 1.5rem;"><a href="/services">See what each step includes, and book a Quick Check or Stack Audit</a></p>
+    <p style="margin-top: 1.5rem;"><a href="/services">See what each step includes and book</a></p>
   </section>
 
   <section id="how" class="container container--wide block">
@@ -107,7 +107,7 @@ const steps = [
     <div class="container container--wide cta__inner">
       <div>
         <h2>Not sure where to start?</h2>
-        <p>Book a free 15-minute intro. No pressure, no jargon.</p>
+        <p>Not sure which step fits? Book a free 15-minute intro and we'll find the right next step for your business.</p>
       </div>
       <a href={BOOKING_URL} class="cta__btn">{BOOKING_LABEL}</a>
     </div>
