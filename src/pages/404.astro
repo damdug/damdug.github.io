@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+Astro.response.status = 404;
+---
+<BaseLayout title="Page not found" description="That page isn't here.">
+  <div class="container section">
+    <h1 style="margin-bottom: var(--space-md);">Page not found</h1>
+    <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">That page isn't here. Try the <a href="/notes" style="color: var(--accent);">Notes</a> or go back to the <a href="/" style="color: var(--accent);">home page</a>.</p>
+  </div>
+</BaseLayout>

@@ -6,11 +6,13 @@ interface Props {
   description?: string;
   date: Date;
   category: string;
+  slug?: string;
 }
-const { title, description, date, category } = Astro.props;
+const { title, description, date, category, slug } = Astro.props;
+const image = slug ? `/images/og/${slug}.png` : undefined;
 const formatted = date.toISOString().split('T')[0];
 ---
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} image={image}>
   <article class="container section">
     <header style="margin-bottom: var(--space-xl); padding-bottom: var(--space-lg); border-bottom: 1px solid var(--border);">
       <div style="display: flex; gap: var(--space-sm); align-items: center; margin-bottom: var(--space-md); flex-wrap: wrap;">

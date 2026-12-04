@@ -1,18 +1,13 @@
 ---
-import { getCollection } from 'astro:content';
 import NoteLayout from '../../layouts/NoteLayout.astro';
+import { getPublishedNotes, NOTES_CACHE_CONTROL } from '../../utils/notes';
 
-export const prerender = true;
+const { slug } = Astro.params;
+const notes = await getPublishedNotes();
+const note = notes.find((n) => n.slug === slug);
+if (!note) return Astro.rewrite('/404');
 
-export async function getStaticPaths() {
-  const notes = await getCollection('notes', ({ data }) => !data.draft);
-  return notes.map(note => ({
-    params: { slug: note.slug },
-    props: { note },
-  }));
-}
-
-const { note } = Astro.props;
+Astro.response.headers.set('Cache-Control', NOTES_CACHE_CONTROL);
 const { Content } = await note.render();
 ---
 <NoteLayout 
@@ -20,6 +15,7 @@ const { Content } = await note.render();
   description={note.data.description}
   date={note.data.date}
   category={note.data.category}
+  slug={note.slug}
 >
   <Content />
 </NoteLayout>
