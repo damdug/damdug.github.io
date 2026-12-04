@@ -4,16 +4,16 @@ import { BOOKING_URL, BOOKING_LABEL, QUICK_CHECK_URL, QUICK_CHECK_LABEL, STACK_A
 const services = [
   { n: '01', name: 'Quick Check', price: '$100', body: 'A 45-minute call and a one-page list of the three fixes that will help most, within two business days. It also checks that people can find you. A low-risk way to see how I work and whether we fit.', url: QUICK_CHECK_URL, label: QUICK_CHECK_LABEL },
   { n: '02', name: 'Stack Audit', price: '$495', body: 'A detailed review of every site, account, listing and tool you use. You get what to keep, fix, cut and add, who owns what, what it costs, the numbers to measure against, a written findings document within five business days of your discovery call, and a 60-minute walkthrough. Enough to build your own plan if you want to.', url: STACK_AUDIT_URL, label: STACK_AUDIT_LABEL },
-  { n: '03', name: 'Roadmap', price: '$1,995', body: 'The full package: your Stack Audit, then a repeatable plan built from it. The right platforms, the types of posts to share and when to share them, a plan for being found, a 90-day calendar, and the numbers to watch. A repeatable template you run yourself.', url: FULL_PACKAGE_URL, label: FULL_PACKAGE_LABEL },
-  { n: '04', name: 'Ongoing Support', price: '$400 a month', body: 'A monthly call, a review of your numbers, help with new content ideas and a refresh of your plan each quarter while you run the Roadmap yourself. Month to month. Cancel anytime.', url: BOOKING_URL, label: 'Talk to me first' },
-  { n: '+', name: 'Build', price: 'Custom quote', body: 'Anything else you need, such as a simple website or setup work. Each job gets its own written quote before work starts.', url: BOOKING_URL, label: 'Talk to me first' },
+  { n: '03', name: 'Stack Audit + Roadmap', price: '$1,995', body: 'Everything in the Stack Audit, plus a plan built on what it found. Step 1, the Stack Audit: your stack map, overlaps and gaps, the one change to make first, and a walkthrough call. Step 2, the Roadmap: an analysis of the numbers you already count (calls, bookings, walk-ins), a documented routine, templates for posts, calendar and tracker, a plan for being found, the numbers to watch, and a 90-day plan you can run yourself and repeat.', url: FULL_PACKAGE_URL, label: FULL_PACKAGE_LABEL },
+  { n: '04', name: 'Ongoing Support', price: '$400 a month', body: 'A monthly call, a review of your numbers, help with new content ideas and a refresh of your plan each quarter while you run the Roadmap yourself. Month to month. Cancel anytime.', url: BOOKING_URL, label: BOOKING_LABEL },
+  { n: '+', name: 'Build', price: 'Custom quote', body: 'Anything else you need, such as a simple website or setup work. Each job gets its own written quote before work starts.', url: BOOKING_URL, label: BOOKING_LABEL },
 ];
 ---
 <BaseLayout title="Services" description="From a Quick Check to a full Roadmap, a clear path to an online presence you can manage yourself. Fixed prices, no contracts.">
   <article class="container section">
     <p class="label">Services</p>
     <h1 style="margin-top: var(--space-sm);">Start where you are. Add help only when you need it.</h1>
-    <p style="margin-top: var(--space-md);">Each step stands on its own, and each one leaves you with something you can use. Prices are fixed for what is listed, with no contracts and no surprise bills. You can start with a free intro, a Quick Check, a Stack Audit or the full package.</p>
+    <p style="margin-top: var(--space-md);">Each step stands on its own, and each one leaves you with something you can use. Prices are fixed for what's listed, with no contracts and no surprise bills. You can start with a free intro, a Quick Check, a Stack Audit or the full package.</p>
 
     <div style="margin-top: var(--space-xl); display: flex; flex-direction: column; gap: var(--space-lg);">
       {services.map((s) => (
@@ -28,14 +28,10 @@ const services = [
     </div>
 
     <div style="margin-top: var(--space-xl);">
-      <p class="label">How the steps fit together</p>
-      <p style="margin-top: var(--space-sm);">The Quick Check fee counts toward a Stack Audit booked within 14 days. The Stack Audit fee counts toward the full package booked within 14 days of your walkthrough. However you start, the whole path costs $1,995. You can stop at any step.</p>
-    </div>
-
-    <div style="margin-top: var(--space-xl);">
-      <p class="label">How being found really works</p>
-      <p style="margin-top: var(--space-sm);">People find a business when its name, address, hours and services are the same, correct and complete everywhere they look: Google, Facebook, Instagram, directories and your own site. Real reviews from real customers help too. None of this is a trick, and none of it stops working when you stop paying someone.</p>
-      <p style="margin-top: var(--space-sm);">What I stand behind: I focus on what is in your control. I show you what to fix, help you fix it, and track the numbers that matter, like calls, bookings and messages. I make no promises about rankings or follower counts, because nobody honestly can, and I do not sell link packages. I am a strategist, not an outside social media manager: I build the system, and you run it, so your customers hear from you and your time goes back to the part of the business you love.</p>
+      <p class="label">How it fits together</p>
+      <p style="margin-top: var(--space-sm);">Your online presence is everywhere your business shows up online: your website, your Google listing, your social accounts, your reviews, and the tools people use to book or pay. I turn it into one planned, documented system, so you know what to say, where to say it, how often, and what to measure.</p>
+      <p style="margin-top: var(--space-sm);">Each step builds on the last. The Quick Check fee counts toward a Stack Audit booked within 14 days. The Stack Audit fee counts toward the full package booked within 14 days of your walkthrough. However you start, you pay for the full package once, and you can stop at any step.</p>
+      <p style="margin-top: var(--space-sm);">I build the system. You run it, and your time goes back to the business.</p>
     </div>
 
     <p style="margin-top: var(--space-xl); color: var(--text-primary);">Not sure which step fits? Book a free 15-minute intro and we'll find the right next step for your business.</p>

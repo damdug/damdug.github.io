@@ -11,7 +11,7 @@ const notes = (await getCollection('notes', ({ data }) => !data.draft))
     <h1 style="margin-bottom: var(--space-sm);">Notes</h1>
     <p style="margin-bottom: var(--space-lg); color: var(--text-secondary);">Short, practical posts on running one clear online presence, so your time goes back to the part of the business you love.</p>
     {notes.length === 0 ? (
-      <p style="color: var(--text-tertiary);">First note coming soon.</p>
+      <p style="color: var(--text-tertiary);">The first Note publishes December 7.</p>
     ) : (
       <div>
         {notes.map((note) => (

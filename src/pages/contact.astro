@@ -4,8 +4,8 @@ import { BOOKING_URL } from '../config';
 ---
 <BaseLayout title="Contact" description="Send a note about your online presence. I reply within one business day.">
   <article class="container section">
-    <h1 style="margin-bottom: var(--space-lg);">Contact</h1>
-    <p style="margin-bottom: var(--space-xl); max-width: 65ch;">Tell me a little about your business and what feels scattered or stuck. I reply within one business day. Prefer a call? <a href={BOOKING_URL}>Book a free 15-minute intro</a>.</p>
+    <h1 style="margin-bottom: var(--space-lg);">Say hello</h1>
+    <p style="margin-bottom: var(--space-xl); max-width: 65ch;">Tell me about your business and where your online presence feels scattered. A few lines is plenty: what you do, where you show up online, and what you'd like to run more easily. I read every message and reply within one business day. Would you rather talk it through? <a href={BOOKING_URL}>Book a free 15-minute intro</a>.</p>
 
     <div style="max-width: 600px;">
       <form action="https://formspree.io/f/xnqegrgq" method="POST" style="display: flex; flex-direction: column; gap: var(--space-lg);">
@@ -21,9 +21,9 @@ import { BOOKING_URL } from '../config';
         </div>
         <div>
           <label for="message" class="label" style="display: block; margin-bottom: var(--space-xs);">Message</label>
-          <textarea id="message" name="message" required class="form-input" rows="8" style="width: 100%; resize: vertical; font-family: var(--font-mono);"></textarea>
+          <textarea id="message" name="message" required placeholder="What do you do, and where does your online presence feel scattered?" class="form-input" rows="8" style="width: 100%; resize: vertical; font-family: var(--font-mono);"></textarea>
         </div>
-        <button type="submit" class="btn btn--accent">Send Message</button>
+        <button type="submit" class="btn btn--accent">Send message</button>
       </form>
     </div>
   </article>
