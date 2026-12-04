@@ -2,10 +2,10 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { BOOKING_URL, BOOKING_LABEL, QUICK_CHECK_URL, QUICK_CHECK_LABEL, STACK_AUDIT_URL, STACK_AUDIT_LABEL, FULL_PACKAGE_URL, FULL_PACKAGE_LABEL } from '../config';
 const services = [
-  { n: '01', name: 'Quick Check', price: '$100', body: 'A 45-minute call and a one-page list of the three fixes that will help most, within two business days. It also checks that people can find you. A low-risk way to see how I work and whether we fit.', url: QUICK_CHECK_URL, label: QUICK_CHECK_LABEL },
-  { n: '02', name: 'Stack Audit', price: '$495', body: 'A detailed review of every site, account, listing and tool you use. You get what to keep, fix, cut and add, who owns what, what it costs, the numbers to measure against, a written findings document within five business days of your discovery call, and a 60-minute walkthrough. Enough to build your own plan if you want to.', url: STACK_AUDIT_URL, label: STACK_AUDIT_LABEL },
-  { n: '03', name: 'Stack Audit + Roadmap', price: '$1,995', body: 'Everything in the Stack Audit, plus a plan built on what it found. Step 1, the Stack Audit: your stack map, overlaps and gaps, the one change to make first, and a walkthrough call. Step 2, the Roadmap: an analysis of the numbers you already count (calls, bookings, walk-ins), a documented routine, templates for posts, calendar and tracker, a plan for being found, the numbers to watch, and a 90-day plan you can run yourself and repeat.', url: FULL_PACKAGE_URL, label: FULL_PACKAGE_LABEL },
-  { n: '04', name: 'Ongoing Support', price: '$400 a month', body: 'A monthly call, a review of your numbers, help with new content ideas and a refresh of your plan each quarter while you run the Roadmap yourself. Month to month. Cancel anytime.', url: BOOKING_URL, label: BOOKING_LABEL },
+  { n: '01', name: 'Quick Check', price: '$100', body: 'A short, focused look at your online presence, so you know what to fix first.', gets: ['A 45-minute call', 'A one-page list of your three most useful fixes, in the order to do them, within two business days', 'A first step for each fix'], next: 'Start on the first fix this week, or go on to a Stack Audit.', url: QUICK_CHECK_URL, label: QUICK_CHECK_LABEL },
+  { n: '02', name: 'Stack Audit', price: '$495', body: 'A full review of your online presence, written up so you can act on it.', gets: ['A 60-minute discovery call', 'Every site, account, listing and tool, with who owns each and what it costs', 'What to keep, fix, cut and add', 'The numbers to measure against', 'A written findings document within five business days of your call', 'A 60-minute walkthrough'], next: 'Work through the list yourself, hand it to someone else, or continue to the full package.', url: STACK_AUDIT_URL, label: STACK_AUDIT_LABEL },
+  { n: '03', name: 'Stack Audit + Roadmap', price: '$1,995', body: 'Everything in the Stack Audit, plus a plan built on what it found.', gets: ['Your Stack Audit and walkthrough', 'An analysis of the numbers you already count: calls, bookings, walk-ins', 'Platform choices and a plan for being found', 'Post templates, a posting schedule and a 90-day calendar', 'A routine, with a 30-day checkpoint to review your numbers', 'A guide for replying to customers'], next: 'Start your calendar on Monday and run it yourself.', url: FULL_PACKAGE_URL, label: FULL_PACKAGE_LABEL },
+  { n: '04', name: 'Ongoing Support', price: '$400 a month', body: 'Monthly guidance while you run your plan. Month to month, cancel anytime.', gets: ['A 45-minute monthly call to review your numbers and adjust the next 30 days', 'A short written summary within two business days', 'Feedback on next month\'s calendar and content ideas', 'Email questions answered within two business days', 'A refresh of your 90-day plan every third month'], next: 'Leave each month knowing what to do in the next 30 days.', url: BOOKING_URL, label: BOOKING_LABEL },
   { n: '+', name: 'Build', price: 'Custom quote', body: 'Anything else you need, such as a simple website or setup work. Each job gets its own written quote before work starts.', url: BOOKING_URL, label: BOOKING_LABEL },
 ];
 ---
@@ -22,6 +22,12 @@ const services = [
           <h3 style="margin-top: var(--space-xs);">{s.name}</h3>
           <p style="margin-top: var(--space-xs); font-family: var(--font-mono); color: var(--accent);">{s.price}</p>
           <p style="margin-top: var(--space-sm);">{s.body}</p>
+          {s.gets && (
+            <ul style="margin-top: var(--space-sm); padding-left: 1.25rem; list-style: disc;">
+              {s.gets.map((g) => <li style="margin-top: var(--space-xs);">{g}</li>)}
+            </ul>
+          )}
+          {s.next && <p style="margin-top: var(--space-sm);"><strong>Then:</strong> {s.next}</p>}
           <p style="margin-top: var(--space-sm);"><a href={s.url} class="btn btn--accent">{s.label}</a></p>
         </div>
       ))}
