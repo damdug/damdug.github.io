@@ -3,17 +3,17 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { BOOKING_URL, BOOKING_LABEL } from '../config';
 
 const pains = [
-  { title: 'You do not know where to start.', body: 'Which platforms, what to say, and how often. Everyone has an opinion and none of it fits your business.' },
+  { title: 'You don\'t know where to start.', body: 'Which platforms, what to say, and how often. Everyone has an opinion and none of it fits your business.' },
   { title: 'The same post on five platforms.', body: 'Hours go to copying and pasting instead of running the business.' },
-  { title: 'Messaging that does not match.', body: 'Your website says one thing, Instagram another, and nobody could say which is right.' },
+  { title: 'Messaging that doesn\'t match.', body: 'Your website says one thing, Instagram another, and nobody could say which is right.' },
   { title: 'Hiring help, then doing most of it anyway.', body: 'You supply the message, the photos and the content, then review it at the last minute.' },
-  { title: 'Paying an agency and not sure what you got.', body: 'Big invoices for work you cannot judge, in terms you do not use.' },
-  { title: 'Tools that do not talk to each other.', body: 'And nobody wrote down how any of it works.' },
+  { title: 'Paying an agency and not sure what you got.', body: 'Big invoices for work you can\'t judge, in terms you don\'t use.' },
+  { title: 'Tools that don\'t talk to each other.', body: 'And nobody wrote down how any of it works.' },
 ];
 const services = [
   { n: '01', name: 'Quick Check', price: '$100', body: 'A 45-minute call and a one-page list of the three fixes that will help most, plus a check that people can find you. A low-risk way to see how I work.' },
   { n: '02', name: 'Stack Audit', price: '$495', body: 'A detailed review of every site, account, listing and tool you use, showing what to keep, fix, cut and add.' },
-  { n: '03', name: 'Roadmap', price: '$1,995', body: 'A repeatable plan built from your audit: the right platforms, the types of posts to share and when, a plan for being found, and the numbers to watch.' },
+  { n: '03', name: 'Stack Audit + Roadmap', price: '$1,995', body: 'Everything in the Stack Audit, plus a plan built on what it found: an analysis of the numbers you already count, a documented routine, templates and a 90-day plan you can run yourself and repeat.' },
   { n: '04', name: 'Ongoing Support', price: '$400 a month', body: 'A monthly call and help with new ideas while you run the plan yourself. Month to month, cancel anytime.' },
   { n: '+', name: 'Build', price: 'Custom quote', body: 'Anything else you need, such as a simple website or setup work, quoted in writing before work starts.' },
 ];
@@ -75,13 +75,13 @@ const steps = [
 
   <section id="services" class="container container--wide block">
     <h2>Strategy first. Then a build you can run.</h2>
-    <p class="block__intro">I start with what you actually need, in which tools, and why. Then I set it up and leave you clear documentation, so you are never dependent on me. I work out the message and the system first, so whoever does the work, whether that is you, me or an agency, has everything they need.</p>
+    <p class="block__intro">I start with what you actually need, in which tools, and why. Then I set it up and leave you clear documentation, so you're never dependent on me. I work out the message and the system first, so whoever does the work, whether that is you, me or an agency, has everything they need.</p>
     <div class="grid grid--services">
       {services.map((s) => (
         <div class="service"><span class="label">{s.n}</span><h3>{s.name}</h3><p class="service__price">{s.price}</p><p>{s.body}</p></div>
       ))}
     </div>
-    <p style="margin-top: 1.5rem;"><a href="/services">See what each step includes, and book a Quick Check or Stack Audit</a></p>
+    <p style="margin-top: 1.5rem;"><a href="/services">See what each step includes and book</a></p>
   </section>
 
   <section id="how" class="container container--wide block">
@@ -98,7 +98,7 @@ const steps = [
     <div class="monogram" aria-hidden="true">DG</div>
     <div>
       <h2>Hello, I'm Douglas.</h2>
-      <p>I have spent over 20 years helping organizations choose and run the right technology. I have led product and AI strategy at a software company, and I have run a small business myself, so I know your hours are limited. I live in Ensenada, Baja California, and work with clients online.</p>
+      <p>I've spent over 20 years helping organizations choose and run the right technology. I've led product and AI strategy at a software company, and I've run small businesses of my own, so I know your hours are limited. I live in Ensenada, Baja California, and work with clients online.</p>
       <p><a href="/about">More about me</a></p>
     </div>
   </section>
@@ -107,7 +107,7 @@ const steps = [
     <div class="container container--wide cta__inner">
       <div>
         <h2>Not sure where to start?</h2>
-        <p>Book a free 15-minute intro. No pressure, no jargon.</p>
+        <p>Not sure which step fits? Book a free 15-minute intro and we'll find the right next step for your business.</p>
       </div>
       <a href={BOOKING_URL} class="cta__btn">{BOOKING_LABEL}</a>
     </div>

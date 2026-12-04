@@ -1,7 +1,7 @@
 ---
 title: "One post, five platforms is a tax on the work you love"
 description: "Re-posting the same thing everywhere feels productive. Here is the simpler system that replaces it."
-date: 2026-12-07
+date: 2027-01-04
 category: time
 draft: true
 ---

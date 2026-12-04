@@ -1,5 +1,5 @@
 ---
-import { EMAIL, LINKEDIN_URL, COFFEE_URL } from '../config';
+import { EMAIL, LINKEDIN_URL, FACEBOOK_URL, COFFEE_URL } from '../config';
 const year = new Date().getFullYear();
 ---
 <footer class="site-footer">
@@ -9,6 +9,7 @@ const year = new Date().getFullYear();
       <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
       <a href={COFFEE_URL} target="_blank" rel="noopener noreferrer">Buy me a coffee</a>
       <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer">Facebook</a>
     </span>
   </div>
 </footer>
