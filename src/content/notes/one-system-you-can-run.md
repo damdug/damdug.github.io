@@ -3,7 +3,7 @@ title: "What I do, and why I write it all down"
 description: "How I turn a scattered online presence into one documented system you can run, one step at a time."
 date: 2026-12-21
 category: systems
-draft: true
+draft: false
 ---
 
 In my last Note I said an online presence should start with the real business. Here's what that looks like when we work together.

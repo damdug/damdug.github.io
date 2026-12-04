@@ -3,7 +3,7 @@ title: "Start with the business, not the platform"
 description: "Who I am, how I think about online presence, and the measure I work from."
 date: 2026-12-07
 category: systems
-draft: true
+draft: false
 ---
 
 I'm Douglas Galloway. For more than 20 years I've chosen and used technology for a living: product and AI strategy at a software company, and small businesses of my own. I've been the owner who had to figure out where to post, what to pay for, and whether any of it worked.
