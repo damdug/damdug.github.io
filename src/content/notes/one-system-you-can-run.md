@@ -1,31 +1,37 @@
 ---
-title: "What I do, and why I write it all down"
-description: "How I turn a scattered online presence into one documented system you can run, one step at a time."
+title: "You already have a system. Start by writing it down."
+description: "Most owners already run a routine without seeing it. Writing down what you really do is the first step from habit to best practice."
 date: 2026-12-21
 category: systems
 draft: false
 ---
 
-In my last Note I said an online presence should start with the real business. Here's what that looks like when we work together.
+In my first Note I said most of the trouble is scattered, not missing. Here's the other half: scattered doesn't mean you have no system. It means you have one you can't see yet.
 
-The goal is one system you run yourself: a written plan for what you say, where you say it, how often, and what you measure. I build it, document it, and hand it over. You don't need to take all of it at once. Each step stands on the one before.
+Think about how a post happens in your business. There's a routine behind it: where ideas come from, where photos live, when it goes out, how you check it. You've repeated it enough that it runs on habit. Habits are a system, just an unwritten one.
 
-## The steps
+## Why it stays invisible
 
-**A free 15-minute intro.** We talk about your business and where things feel scattered. No preparation needed.
+Habits don't show up until you write them down. Until then, you can't tell which ones are working, which steps repeat, or where a step is missing.
 
-**Quick Check.** A 45-minute call, then a one-page list of the three most useful fixes, in order, with a first step for each. You can start the same week.
+## How I work
 
-**Stack Audit.** A full review of every site, account, listing and tool you use: who owns it, what it costs, and what to keep, fix, cut or add. It's written up so you can act on it, and we go through it together.
+This is the method I work from, and you can try it on one task today.
 
-**Stack Audit + Roadmap.** The audit, plus a plan built on what it found. You get post templates, a schedule, a 90-day calendar, the numbers to watch, and a guide for replying to customers. We check in at day 30, 60 and 90.
+1. **Write down what you actually do.** Not what you think you should do. Take your last post and list every step in the order it happened, including the small ones.
+2. **Read it back.** Notice what works, what repeats, and what's missing or out of order.
+3. **Keep, fix, cut or add.** Keep the habits that work. Fix the ones that don't. Cut the extra steps. Add the missing ones.
+4. **Make it repeatable.** Turn what's left into a template and a schedule, so you decide once instead of every time.
+5. **Measure.** Watch two numbers: the hours it takes, and the posts you published against the posts you planned.
 
-**Ongoing Support.** A monthly call, a written summary, and feedback on what you plan next, while you run it.
+That's how a habit becomes a best practice: you see it, you improve it, and then you can repeat it.
 
-## What you leave with
+## Worth doing even for the small things
 
-Documents you keep and use: a PDF of findings, a plan, templates and a calendar. The system is the thing you own. My coaching helps you run it, and then you can run it without me.
+When you rebuild a routine from memory each time, you spend thought on it each time. Written down, it's easier to follow, quicker to repeat, and ready to hand to a helper as the business grows.
 
-## Where to start
+## From one task to your whole presence
 
-Most people start with the free intro. If you already know your accounts are a mess, we can talk about the Stack Audit. If you want something small first, the Quick Check is built for that.
+One task is a good place to start. Your online presence has many of them: the website, listings, social pages, messages, bookings. Deciding which habits to keep, which to change, and in what order is the harder part, and it goes faster with someone who's done it before.
+
+That's what a Stack Audit does. It writes down what you have and how it runs now, then sorts it into keep, fix, cut or add. The Roadmap turns that into a plan you can run.
