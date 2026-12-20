@@ -3,40 +3,46 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { BOOKING_URL, BOOKING_LABEL } from '../config';
 
 const pains = [
-  { title: 'You don\'t know where to start.', body: 'Which platforms, what to say, and how often. Everyone has an opinion and none of it fits your business.' },
-  { title: 'The same post on five platforms.', body: 'Hours go to copying and pasting instead of running the business.' },
-  { title: 'Messaging that doesn\'t match.', body: 'Your website says one thing, Instagram another, and nobody could say which is right.' },
-  { title: 'Hiring help, then doing most of it anyway.', body: 'You supply the message, the photos and the content, then review it at the last minute.' },
-  { title: 'Paying an agency and not sure what you got.', body: 'Big invoices for work you can\'t judge, in terms you don\'t use.' },
-  { title: 'Tools that don\'t talk to each other.', body: 'And nobody wrote down how any of it works.' },
+  { title: "You don't know where to start.", body: "Which tools, which platforms, what to say, how often. Everyone has an opinion and none of it fits your business." },
+  { title: "The same post on five platforms.", body: "Hours go to copying and pasting instead of running the business." },
+  { title: "AI tools you tried once.", body: "You got generic results and went back to doing it by hand. Or your team is using AI and nobody has said what's safe to share." },
+  { title: "Messaging that doesn't match.", body: "Your website says one thing, Instagram another, and nobody could say which is right." },
+  { title: "Hiring help, then doing most of it anyway.", body: "You supply the message, the photos and the content, then review it at the last minute." },
+  { title: "Paying for tools and not sure what you got.", body: "Big invoices for work you can't judge, in terms you don't use." },
+];
+const areas = [
+  { name: "Business strategy", body: "Which tools earn their place, and what to stop paying for." },
+  { name: "Digital engagement", body: "One message across your website, social and listings, on a routine you can keep." },
+  { name: "AI guidance", body: "What your team can use AI for, what never goes into it, and a guide everyone follows." },
+  { name: "Online operations", body: "Bookings and payments that work together, with a written procedure for each." },
 ];
 const services = [
-  { n: '01', name: 'Quick Check', price: '$100', body: 'A 45-minute call and a one-page list of the three fixes that will help most, plus a check that people can find you. A low-risk way to see how I work.' },
-  { n: '02', name: 'Stack Audit', price: '$495', body: 'A detailed review of every site, account, listing and tool you use, showing what to keep, fix, cut and add.' },
-  { n: '03', name: 'Stack Audit + Roadmap', price: '$1,995', body: 'Everything in the Stack Audit, plus a plan built on what it found: an analysis of the numbers you already count, a documented routine, templates and a 90-day plan you can run yourself and repeat.' },
-  { n: '04', name: 'Ongoing Support', price: '$400 a month', body: 'Monthly guidance while you run your plan. Month to month, cancel anytime.' },
-  { n: '+', name: 'Build', price: 'Custom quote', body: 'Anything else you need, such as a simple website or setup work, quoted in writing before work starts.' },
+  { n: '01', name: 'Quick Check', price: '$100', body: '45 minutes, then a short written brief: your top priorities in order, each with a first step. A low-risk way to see how I work.' },
+  { n: '02', name: 'Stack Audit', price: '$495', body: 'Everything you use, on one page: what it costs, who owns it, and what to keep, fix, cut or add.' },
+  { n: '03', name: 'Stack Audit + Roadmap', price: '$1,995', body: 'Everything in the Stack Audit, plus a written playbook for how your business runs online, built with you so anyone can follow it.' },
+  { n: '04', name: 'Ongoing Support', price: '$400 a month', body: 'Monthly guidance while you put the playbook to work. Month to month, cancel anytime.' },
+  { n: '+', name: 'Build', price: 'Custom quote', body: 'A simple website or setup work, quoted in writing first. Larger builds go to a specialist, working from your documentation.' },
 ];
 const steps = [
   { title: 'We talk', body: 'A free 15-minute intro.' },
-  { title: 'I review', body: 'Everything you use, in one place.' },
-  { title: 'You get a plan', body: 'In plain language, with next steps.' },
-  { title: 'You run it', body: 'With a written plan, and monthly support if you want it.' },
+  { title: 'I review', body: 'Everything you use, in one place, including AI.' },
+  { title: 'You get your playbook', body: 'Plain language, with next steps.' },
+  { title: 'You run it', body: 'With monthly support if you want it.' },
 ];
 ---
 
-<BaseLayout title="Business Strategy & Digital Engagement Consulting">
+<BaseLayout title="Digital Strategy Consulting for Small Business" description="Practical guidance on the tools you use, AI included. I help small business owners run their digital side well, then write it down so they can run it themselves.">
   <section class="hero container container--wide">
     <div class="hero__text">
-      <p class="label">Business Strategy &amp; Digital Engagement</p>
+      <p class="label">Digital Strategy Consulting</p>
       <h1>Managing your online presence shouldn't feel like a second job.</h1>
-      <p class="hero__lede">I help small businesses and sole proprietors turn a scattered digital presence into one coherent, documented system that is easy to run yourself. You leave with a method, not just a batch of posts, so you always know what to say, where to say it, and how to keep it up.</p>
+      <p class="hero__lede">Your website, your social accounts, your bookings, the AI tools your team is trying: most owners run all of it from memory and a pile of logins. I help you decide what to keep, set it up so it works together, and write it down so it runs without you babysitting it.</p>
       <div class="hero__actions">
         <a href={BOOKING_URL} class="btn btn--accent">{BOOKING_LABEL}</a>
         <a href="#how">See how it works</a>
       </div>
     </div>
-    <svg class="hero__art" viewBox="0 0 520 320" role="img" aria-label="Diagram: on the left, a website, social accounts, booking, email and payments tangled together; on the right, the same tools tidy inside one system.">
+    <svg class="hero__art" viewBox="0 0 520 320" role="img" aria-label="Diagram: on the left, a website, social accounts, booking, email, payments and AI tools tangled together; on the right, the same tools tidy inside one documented system.">
       <text x="20" y="26" font-size="14" font-weight="600" fill="#5E6B6E">Today</text>
       <g stroke="#BCC8BD" stroke-width="2" fill="none">
         <path d="M72 66 L82 146" /><path d="M72 66 L182 166" /><path d="M172 86 L72 226" /><path d="M82 146 L172 246" /><path d="M182 166 L72 226" /><path d="M172 86 L82 146" /><path d="M182 166 L172 246" />
@@ -47,17 +53,18 @@ const steps = [
         <rect x="40" y="130" width="84" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5CB" /><text x="82" y="151" text-anchor="middle">Booking</text>
         <rect x="140" y="150" width="84" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5CB" /><text x="182" y="171" text-anchor="middle">Email</text>
         <rect x="30" y="210" width="84" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5CB" /><text x="72" y="231" text-anchor="middle">Payments</text>
-        <rect x="130" y="230" width="84" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5CB" /><text x="172" y="251" text-anchor="middle">Logins?</text>
+        <rect x="130" y="230" width="84" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5CB" /><text x="172" y="251" text-anchor="middle">AI tools</text>
       </g>
       <path d="M240 160 L282 160" stroke="#2F4B3A" stroke-width="3" /><path d="M276 150 L290 160 L276 170" stroke="#2F4B3A" stroke-width="3" fill="none" />
       <rect x="304" y="30" width="208" height="270" rx="16" fill="#FFFFFF" stroke="#2F4B3A" stroke-width="2" />
       <text x="324" y="64" font-size="14" font-weight="600" fill="#2F4B3A">One system, documented</text>
       <g font-size="13" fill="#1E2A2E" font-weight="500">
-        <rect x="324" y="84" width="168" height="30" rx="8" fill="#EBF0EA" /><text x="340" y="104">Website</text>
-        <rect x="324" y="122" width="168" height="30" rx="8" fill="#EBF0EA" /><text x="340" y="142">Social</text>
-        <rect x="324" y="160" width="168" height="30" rx="8" fill="#EBF0EA" /><text x="340" y="180">Booking</text>
-        <rect x="324" y="198" width="168" height="30" rx="8" fill="#EBF0EA" /><text x="340" y="218">Email</text>
-        <rect x="324" y="236" width="168" height="30" rx="8" fill="#EBF0EA" /><text x="340" y="256">Payments</text>
+        <rect x="324" y="78" width="168" height="28" rx="8" fill="#EBF0EA" /><text x="340" y="97">Website</text>
+        <rect x="324" y="113" width="168" height="28" rx="8" fill="#EBF0EA" /><text x="340" y="132">Social</text>
+        <rect x="324" y="148" width="168" height="28" rx="8" fill="#EBF0EA" /><text x="340" y="167">Booking</text>
+        <rect x="324" y="183" width="168" height="28" rx="8" fill="#EBF0EA" /><text x="340" y="202">Email</text>
+        <rect x="324" y="218" width="168" height="28" rx="8" fill="#EBF0EA" /><text x="340" y="237">Payments</text>
+        <rect x="324" y="253" width="168" height="28" rx="8" fill="#EBF0EA" /><text x="340" y="272">AI tools</text>
       </g>
     </svg>
   </section>
@@ -73,9 +80,19 @@ const steps = [
     </div>
   </section>
 
+  <section class="container container--wide block">
+    <h2>Where I help</h2>
+    <p class="block__intro">Most owners start with one of these. The approach is the same in each: review it, write it down, run it yourself.</p>
+    <div class="areas">
+      {areas.map((a) => (
+        <div class="area"><h3>{a.name}</h3><p>{a.body}</p></div>
+      ))}
+    </div>
+  </section>
+
   <section id="services" class="container container--wide block">
-    <h2>Strategy first. Then a build you can run.</h2>
-    <p class="block__intro">I start with what you actually need, in which tools, and why. Then I set it up and leave you clear documentation, so you're never dependent on me. I work out the message and the system first, so whoever does the work, whether that is you, me or an agency, has everything they need.</p>
+    <h2>Strategy first. Then a playbook you can run.</h2>
+    <p class="block__intro">I start with what you actually need, in which tools, and why. Then I write it down as a playbook: how things get done, in plain steps anyone can follow. You're never dependent on me, and whoever does the work, whether that's you, your team or an agency, starts with everything they need.</p>
     <div class="grid grid--services">
       {services.map((s) => (
         <div class="service"><span class="label">{s.n}</span><h3>{s.name}</h3><p class="service__price">{s.price}</p><p>{s.body}</p></div>
@@ -91,14 +108,14 @@ const steps = [
         <div class="step"><span class="step__num">{i + 1}</span><p class="step__title">{s.title}</p><p>{s.body}</p></div>
       ))}
     </div>
-    <p class="callout"><strong>A method you keep.</strong> The goal is that you can manage this yourself, with tools you already have or free ones, so your time goes back to the part of the business you love. Fixed prices, no contracts, and anything ongoing is month to month.</p>
+    <p class="callout"><strong>Built to run without me.</strong> The aim is a way of working you can manage yourself, with tools you already have or free ones. Fixed prices, no contracts, and anything ongoing is month to month.</p>
   </section>
 
   <section class="container container--wide about">
     <div class="monogram" aria-hidden="true">DG</div>
     <div>
       <h2>Hello, I'm Douglas.</h2>
-      <p>I've spent over 20 years helping organizations choose and run the right technology. I've led product and AI strategy at a software company, and I've run small businesses of my own, so I know your hours are limited. I live in Ensenada, Baja California, and work with clients online.</p>
+      <p>I've spent over 20 years helping organizations choose and run the right technology, including product and AI strategy at a software company. I've run small businesses of my own, so I know your hours are limited. I live in Ensenada, Baja California, and work with clients online.</p>
       <p><a href="/about">More about me</a></p>
     </div>
   </section>
@@ -145,6 +162,10 @@ const steps = [
   }
   .step__title { margin-top: 0.75rem; font-weight: 600; color: var(--text-primary); }
   .step p:last-child { font-size: 1rem; }
+  .areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; margin-top: 2rem; }
+  .area { padding: 1.25rem 1.5rem; background: var(--bg-elevated); border-radius: 12px; }
+  .area h3 { font-size: 1.125rem; }
+  .area p { margin-top: 0.5rem; font-size: 1rem; }
   .callout { margin-top: 2.5rem; padding: 1.25rem 1.5rem; background: var(--bg-elevated); border-radius: 12px; max-width: none; color: var(--text-primary); }
 
   .about { display: flex; flex-wrap: wrap; gap: 2.5rem; align-items: center; padding-top: 3rem; padding-bottom: 4.5rem; }

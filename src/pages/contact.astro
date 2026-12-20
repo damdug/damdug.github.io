@@ -2,28 +2,44 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { BOOKING_URL } from '../config';
 ---
-<BaseLayout title="Contact" description="Send a note about your online presence. I reply within one business day.">
+<BaseLayout title="Contact" description="Send a note about your online business or how you use AI. I reply within one business day.">
   <article class="container section">
     <h1 style="margin-bottom: var(--space-lg);">Say hello</h1>
-    <p style="margin-bottom: var(--space-xl); max-width: 65ch;">Tell me about your business and where your online presence feels scattered. A few lines is plenty: what you do, where you show up online, and what you'd like to run more easily. I read every message and reply within one business day. Would you rather talk it through? <a href={BOOKING_URL}>Book a free 15-minute intro</a>.</p>
+    <p style="margin-bottom: var(--space-xl); max-width: 65ch;">Tell me about your business and where things feel scattered. A few lines is plenty: what you do, where you show up online, whether you use AI yet, and what you'd like to run more easily. I read every message and reply within one business day. Would you rather talk it through? <a href={BOOKING_URL}>Book a free 15-minute intro</a>.</p>
 
     <div style="max-width: 600px;">
       <form action="https://formspree.io/f/xnqegrgq" method="POST" style="display: flex; flex-direction: column; gap: var(--space-lg);">
         <input type="hidden" name="_subject" value="New inquiry from douglasmgalloway.com" />
         <input type="hidden" name="_next" value="/thank-you" />
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none;" />
         <div>
           <label for="name" class="label" style="display: block; margin-bottom: var(--space-xs);">Name</label>
-          <input type="text" id="name" name="name" required class="form-input" style="width: 100%;" />
+          <input type="text" id="name" name="name" required autocomplete="name" class="form-input" style="width: 100%;" />
         </div>
         <div>
           <label for="email" class="label" style="display: block; margin-bottom: var(--space-xs);">Email</label>
-          <input type="email" id="email" name="email" required class="form-input" style="width: 100%;" />
+          <input type="email" id="email" name="email" required autocomplete="email" class="form-input" style="width: 100%;" />
         </div>
         <div>
           <label for="message" class="label" style="display: block; margin-bottom: var(--space-xs);">Message</label>
-          <textarea id="message" name="message" required placeholder="What do you do, and where does your online presence feel scattered?" class="form-input" rows="8" style="width: 100%; resize: vertical; font-family: var(--font-mono);"></textarea>
+          <textarea id="message" name="message" required placeholder="What do you do, and where does your online business feel scattered?" class="form-input" rows="8" style="width: 100%; resize: vertical; font-family: var(--font-mono);"></textarea>
+        </div>
+        <div>
+          <label for="help_with" class="label" style="display: block; margin-bottom: var(--space-xs);">What would you like help with? (optional)</label>
+          <select id="help_with" name="help_with" class="form-input" style="width: 100%;">
+            <option value="">Choose one</option>
+            <option value="My website and social media">My website and social media</option>
+            <option value="Using AI in my business">Using AI in my business</option>
+            <option value="Bookings and payments">Bookings and payments</option>
+            <option value="Not sure yet">Not sure yet</option>
+          </select>
+        </div>
+        <div>
+          <label for="heard_from" class="label" style="display: block; margin-bottom: var(--space-xs);">How did you hear about this? (optional)</label>
+          <input type="text" id="heard_from" name="heard_from" class="form-input" style="width: 100%;" />
         </div>
         <button type="submit" class="btn btn--accent">Send message</button>
+        <p style="font-size: 0.875rem; color: var(--text-tertiary);">I use your message only to reply to you. It goes through a form service to my inbox.</p>
       </form>
     </div>
   </article>

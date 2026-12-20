@@ -56,3 +56,17 @@ a:hover { color: var(--accent-hover); }
 @media (max-width: 640px) {
   :root { --space-xl: 2rem; --space-2xl: 4rem; }
 }
+
+/* Skip link: hidden until focused by keyboard */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  padding: 0.75rem 1.25rem;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+}
+.skip-link:focus { left: 1rem; top: 1rem; }
