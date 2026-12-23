@@ -23,6 +23,11 @@ const services = [
   { n: '04', name: 'Ongoing Support', price: '$400 a month', body: 'Monthly guidance while you put the playbook to work. Month to month, cancel anytime.' },
   { n: '+', name: 'Build', price: 'Custom quote', body: 'A simple website or setup work, quoted in writing first. Larger builds go to a specialist, working from your documentation.' },
 ];
+const leave = [
+  { name: 'Quick Check', body: 'A written brief of your top priorities, in the order to tackle them, with a first step for each.' },
+  { name: 'Stack Audit', body: 'A written audit of every site, account, listing and tool, with who owns it and what it costs, plus what to keep, fix, cut and add, and the metrics to track. We walk through it together.' },
+  { name: 'Full package', body: 'The audit, plus a playbook built with you: a set of documents and templates you keep and can hand to anyone you hire.' },
+];
 const steps = [
   { title: 'We talk', body: 'A free 15-minute intro.' },
   { title: 'I review', body: 'Everything you use, in one place, including AI.' },
@@ -36,7 +41,7 @@ const steps = [
     <div class="hero__text">
       <p class="label">Digital Strategy Consulting</p>
       <h1>Managing your online presence shouldn't feel like a second job.</h1>
-      <p class="hero__lede">Your website, your social accounts, your bookings, the AI tools your team is trying: most owners run all of it from memory and a pile of logins. I help you decide what to keep, set it up so it works together, and write it down so it runs without you babysitting it.</p>
+      <p class="hero__lede">Your online presence is everything your business does online: your website, social accounts, listings, bookings, payments, email and AI tools. Whether your business is fully digital or only partly, it's how people find you, book you and pay you. It works best with a method behind it: a plan, a few clear processes and a written guide. I help you choose what to keep, connect it, and write it down so it runs smoothly.</p>
       <div class="hero__actions">
         <a href={BOOKING_URL} class="btn btn--accent">{BOOKING_LABEL}</a>
         <a href="#how">See how it works</a>
@@ -82,7 +87,7 @@ const steps = [
 
   <section class="container container--wide block">
     <h2>Where I help</h2>
-    <p class="block__intro">Most owners start with one of these. The approach is the same in each: review it, write it down, run it yourself.</p>
+    <p class="block__intro">Digital strategy is the plan behind your online presence: which tools earn their place, how they work together, and how it's all written down so you can run it yourself. Most owners start with one of these, and the approach is the same in each: review it, write it down, run it yourself.</p>
     <div class="areas">
       {areas.map((a) => (
         <div class="area"><h3>{a.name}</h3><p>{a.body}</p></div>
@@ -99,6 +104,17 @@ const steps = [
       ))}
     </div>
     <p style="margin-top: 1.5rem;"><a href="/services">See what each step includes and book</a></p>
+  </section>
+
+  <section class="container container--wide block">
+    <h2>What you leave with</h2>
+    <p class="block__intro">Every step ends with a document you keep and things you can do the next day.</p>
+    <div class="areas">
+      {leave.map((l) => (
+        <div class="area"><h3>{l.name}</h3><p>{l.body}</p></div>
+      ))}
+    </div>
+    <p style="margin-top: 1.5rem;">If you want more support, Ongoing Support is a monthly review with a written summary and answers by email. If something needs setting up, like a booking page, a Build is quoted in writing first. <a href="/services">See the full list of what each step includes</a>.</p>
   </section>
 
   <section id="how" class="container container--wide block">
