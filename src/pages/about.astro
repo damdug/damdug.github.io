@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { BOOKING_URL, BOOKING_LABEL } from '../config';
+import { BOOKING_URL, BOOKING_LABEL, LINKEDIN_URL } from '../config';
 ---
 <BaseLayout title="About" description="Douglas M. Galloway is a digital strategy consultant who helps small business owners decide what technology to use, from the website and social media to bookings, payments and AI, and write it down so they can run it themselves.">
   <article class="container section">
@@ -21,6 +21,8 @@ import { BOOKING_URL, BOOKING_LABEL } from '../config';
       <p>I help you decide what to use, make it work together, and write it down so you can run it yourself. Anyone you hire later starts with a clear plan.</p>
 
       <p>I'm also a cofounder of <a href="https://esoteriaai.com" target="_blank" rel="noopener noreferrer">Esoteria</a>, where we build custom harnesses: systems that turn large, scattered data into sourced, reviewable answers. I live in Ensenada, Baja California, and work with clients online.</p>
+
+      <p>Recommendations from past clients and colleagues are <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">on LinkedIn</a>.</p>
 
       <p style="color: var(--text-primary); font-family: var(--font-serif); font-size: 1.375rem;">I manufacture and distribute good ideas, with clear instructions for running them yourself.</p>
 
